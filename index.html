@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>NEXAR CRASH — Demo</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="admin.js" defer></script>
+</head>
+<body>
+  <div class="wrap">
+    <header class="brand">
+      <h1>NEXAR CRASH</h1>
+      <p class="tag">Simulasi akses & demo — hanya untuk tujuan edukasi & promosi</p>
+    </header>
+
+    <main class="hero">
+      <div class="left">
+        <h2>Jasa Demo • Panel Akses • Simulasi</h2>
+        <p>
+          Promo: akun demo tersedia — 10 akun siap pakai. 
+          Sistem ini <strong>tidak</strong> melakukan tindakan nyata terhadap WhatsApp atau layanan lain.
+        </p>
+        <a class="btn" href="login.html">Masuk / Lihat Akun</a>
+      </div>
+
+      <div class="right preview-card">
+        <h3>Preview Dashboard</h3>
+        <ul>
+          <li>Daftar akun (10) — status: tersedia / terjual</li>
+          <li>Simulasi hasil (dummy)</li>
+          <li>Log aktivitas (dummy)</li>
+        </ul>
+      </div>
+    </main>
+
+    <section class="features">
+      <div class="card">
+        <h4>Mobile Friendly</h4>
+        <p>Desain responsif, cocok tampil di HP & PC.</p>
+      </div>
+      <div class="card">
+        <h4>Mudah Dijual</h4>
+        <p>Fitur mark-as-sold untuk menandai akun yang sudah terjual (simulasi).</p>
+      </div>
+      <div class="card">
+        <h4>Legal & Aman</h4>
+        <p>Semuanya hanyalah demo — tidak ada exploit atau alat hack.</p>
+      </div>
+    </section>
+
+    <footer class="foot">
+      <p>© NEXAR CRASH • Demo. Untuk keperluan promosi & pembelajaran.</p>
+    </footer>
+  </div>
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Login — NEXAR CRASH</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="admin.js" defer></script>
+</head>
+<body>
+  <div class="login-wrap">
+    <div class="login-card">
+      <h2>NEXAR CRASH</h2>
+      <p class="small">Masuk menggunakan akun demo (10 akun tersedia)</p>
+
+      <form id="loginForm">
+        <label>Username</label>
+        <input id="username" type="text" autocomplete="off" required placeholder="contoh: user01" />
+        <label>Password</label>
+        <input id="password" type="password" autocomplete="off" required placeholder="••••••" />
+        <button type="submit" class="btn">Masuk</button>
+      </form>
+
+      <p class="hint">Butuh akun? Di dashboard ada tombol 'Tampilkan Akun Demo' (simulasi)</p>
+      <a class="link" href="index.html">⬅ Kembali</a>
+    </div>
+  </div>
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Dashboard — NEXAR CRASH</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="admin.js" defer></script>
+</head>
+<body>
+  <div class="dash-wrap">
+    <header class="dash-header">
+      <div>
+        <h1>NEXAR CRASH • Dashboard</h1>
+        <p id="welcomeTxt">Selamat datang, <span id="dashUser">User</span></p>
+      </div>
+      <div class="dash-actions">
+        <button id="showAccountsBtn" class="mini">Tampilkan Akun Demo</button>
+        <button id="logoutBtn" class="mini danger">Logout</button>
+      </div>
+    </header>
+
+    <main class="dash-main">
+      <section class="panel">
+        <h3>Daftar Akun (simulasi)</h3>
+        <input id="searchInput" placeholder="Cari username..." />
+        <div id="accountsList" class="accounts-grid"></div>
+      </section>
+
+      <section class="panel">
+        <h3>Simulasi Hasil</h3>
+        <div id="simLog" class="sim-log">
+          <p class="muted">Belum ada aksi — ini hanya log dummy.</p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="foot">
+      <p>Mode demo • Tidak melakukan aksi nyata terhadap layanan manapun.</p>
+    </footer>
+  </div>
+</body>
+</html>
